@@ -1,1 +1,15 @@
 theme: null
+# Internal working files: keep them out of the public website.
+exclude:
+  - AUDIT.md
+  - AUDIT-impeccable-2026-07-02.md
+  - CLAUDE.md
+  - DESIGN.md
+  - PRODUCT.md
+  - PUSH-TO-GITHUB.md
+  - README.md
+  - customer-positioning-draft.md
+  - prds-backup
+  - quality
+  - v2-lab
+  - qa-audit.js
